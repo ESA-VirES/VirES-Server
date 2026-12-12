@@ -113,7 +113,8 @@ class EvalModelAtTimeAndLocation(WPSProcess):
                 FormatBinaryRaw("application/x-cdf"),
                 FormatBinaryBase64("application/x-hdf5"),
                 FormatBinaryRaw("application/x-hdf5"),
-            )
+            ),
+            allow_input_references=True,
         )),
         ("input_time_format", LiteralData(
             "input_time_format", str, optional=True, title="input time format",
